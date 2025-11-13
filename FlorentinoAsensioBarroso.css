@@ -11,14 +11,14 @@ header {
 }
 /* Estilos generales para el texto y las secciones principales */
 strong {
-    color: rgb(10, 12, 112);
+    color: rgb(19, 156, 190);
 }
 h1 {
     color: bisque;
     text-shadow: #000000 0.1em 0.1em 0.2em;
 }
 h2 {
-    color:rgb(10, 12, 112);
+    color:rgb(19, 156, 190);
     padding-top: 25px;
     padding-left: 25px;
     font-size: 2rem; /* Corrección de font-size */

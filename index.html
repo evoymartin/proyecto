@@ -5,7 +5,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="FlorentinoAsensioBarroso.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href=":/triviasanto.css"
     <title>Florentino Asensio Barroso</title>
+    <!-- ESTILOS PARA EL MODAL -->
+<style>
+    .modal {
+     display: none;
+     position: fixed;
+     left: 0; top: 0;
+     width: 100%; height: 100%;
+     background-color: rgba(0,0,0,0.5);
+     z-index: 1000;
+    }
+    .modal-contenido {
+     background: white;
+     margin: 5% auto;
+     padding: 20px;
+     border-radius: 10px;
+     max-width: 600px;
+     max-height: 80vh;
+     overflow-y: auto;
+    }
+    .cerrar { float: right; cursor: pointer; font-size: 24px; }
+    .correcta { color: green; }
+    .incorrecta { color: red; }
+    .feedback {
+     font-weight: bold;
+     margin-top: 10px;
+     padding: 10px;
+     border-radius: 8px;
+     text-align: center;
+    }
+    .excelente { background-color: #c8f7c5; color: #2d862d; }
+    .bien { background-color: #fff3cd; color: #856404; }
+    .repasar { background-color: #f8d7da; color: #721c24; }
+    </style>
 </head>
 <body>
     <header>
@@ -102,6 +136,148 @@ En reconocimiento a su testimonio de fe y entrega, fue beatificado por el papa J
             </article>
         </section>
     </main>
+    <!-- SECCIÓN PARA JUGAR TRIVIA -->
+<section id="jugar-trivia">
+    <h2>¿Te animas a poner a prueba tus conocimientos?</h2>
+    <button id="abrirTrivia">Comenzar Trivia</button>
+    </section>
+    
+    <!-- MODAL -->
+    <div id="modalTrivia" class="modal">
+     <div class="modal-contenido">
+        <span class="cerrar">&times;</span>
+        <h2>Trivia sobre Florentino Asensio Barroso</h2>
+    
+    <form id="formTrivia">
+     <p><strong>1.</strong> ¿En qué pueblo nació Florentino Asensio Barroso?</p>
+     <label><input type="radio" name="p1" value="Barbastro"> Barbastro</label><br>
+     <label><input type="radio" name="p1" value="Valladolid"> Valladolid</label><br>
+     <label><input type="radio" name="p1" value="Villasexmir"> Villasexmir</label><br>
+     <label><input type="radio" name="p1" value="Madrid"> Madrid</label><br><br>
+    
+     <p><strong>2.</strong> ¿En qué año nació?</p>
+     <label><input type="radio" name="p2" value="1875"> 1875</label><br>
+     <label><input type="radio" name="p2" value="1877"> 1877</label><br>
+     <label><input type="radio" name="p2" value="1880"> 1880</label><br>
+     <label><input type="radio" name="p2" value="1879"> 1879</label><br><br>
+    
+     <p><strong>3.</strong> ¿Dónde cursó sus estudios eclesiásticos?</p>
+     <label><input type="radio" name="p3" value="Universidad Complutense de Madrid"> Universidad Complutense de Madrid</label><br>
+     <label><input type="radio" name="p3" value="Seminario y Universidad Pontificia de Valladolid"> Seminario y Universidad Pontificia de Valladolid</label><br>
+     <label><input type="radio" name="p3" value="El Vaticano"> El Vaticano</label><br>
+     <label><input type="radio" name="p3" value="Zaragoza"> Zaragoza</label><br><br>
+    
+     <p><strong>4.</strong> ¿En qué año fue ordenado sacerdote?</p>
+     <label><input type="radio" name="p4" value="1901"> 1901</label><br>
+     <label><input type="radio" name="p4" value="1905"> 1905</label><br>
+     <label><input type="radio" name="p4" value="1910"> 1910</label><br>
+     <label><input type="radio" name="p4" value="1920"> 1920</label><br><br>
+    
+     <p><strong>5.</strong> ¿Qué papa lo nombró obispo de Barbastro?</p>
+     <label><input type="radio" name="p5" value="Pío X"> Pío X</label><br>
+     <label><input type="radio" name="p5" value="Benedicto XV"> Benedicto XV</label><br>
+     <label><input type="radio" name="p5" value="Pío XI"> Pío XI</label><br>
+     <label><input type="radio" name="p5" value="Pío XII"> Pío XII</label><br><br>
+    
+     <p><strong>6.</strong> ¿Cuándo tomó posesión de la diócesis de Barbastro?</p>
+     <label><input type="radio" name="p6" value="11 de noviembre de 1935"> 11 de noviembre de 1935</label><br>
+     <label><input type="radio" name="p6" value="8 de enero de 1936"> 8 de enero de 1936</label><br>
+     <label><input type="radio" name="p6" value="22 de julio de 1936"> 22 de julio de 1936</label><br>
+     <label><input type="radio" name="p6" value="9 de agosto de 1936"> 9 de agosto de 1936</label><br><br>
+    
+     <p><strong>7.</strong> ¿Qué suceso histórico marcó su breve ministerio episcopal?</p>
+     <label><input type="radio" name="p7" value="Primera Guerra Mundial"> Primera Guerra Mundial</label><br>
+     <label><input type="radio" name="p7" value="Guerra Civil Española"> Guerra Civil Española</label><br>
+     <label><input type="radio" name="p7" value="Revolución Francesa"> Revolución Francesa</label><br>
+     <label><input type="radio" name="p7" value="Segunda Guerra Mundial"> Segunda Guerra Mundial</label><br><br>
+    
+     <p><strong>8.</strong> ¿Qué ocurrió el 22 de julio de 1936?</p>
+     <label><input type="radio" name="p8" value="Fue beatificado"> Fue beatificado</label><br>
+     <label><input type="radio" name="p8" value="Fue arrestado por milicianos republicanos"> Fue arrestado por milicianos republicanos</label><br>
+     <label><input type="radio" name="p8" value="Fue ordenado obispo"> Fue ordenado obispo</label><br>
+     <label><input type="radio" name="p8" value="Tomó posesión de su diócesis"> Tomó posesión de su diócesis</label><br><br>
+    
+     <p><strong>9.</strong> ¿Cómo murió Florentino Asensio Barroso?</p>
+     <label><input type="radio" name="p9" value="De muerte natural"> De muerte natural</label><br>
+     <label><input type="radio" name="p9" value="En un accidente"> En un accidente</label><br>
+     <label><input type="radio" name="p9" value="Asesinado por su fe durante la persecución religiosa"> Asesinado por su fe durante la persecución religiosa</label><br>
+     <label><input type="radio" name="p9" value="En el exilio"> En el exilio</label><br><br>
+    
+     <p><strong>10.</strong> ¿En qué año fue beatificado por el papa Juan Pablo II?</p>
+     <label><input type="radio" name="p10" value="1985"> 1985</label><br>
+     <label><input type="radio" name="p10" value="1997"> 1997</label><br>
+     <label><input type="radio" name="p10" value="2000"> 2000</label><br>
+     <label><input type="radio" name="p10" value="2010"> 2010</label><br><br>
+    
+     <button type="submit">Enviar respuestas</button>
+    </form>
+    
+    <div id="resultado"></div>
+     </div>
+    </div>
+    
+    <!-- SCRIPT para abrir/cerrar y evaluar -->
+    <script>
+    const modal = document.getElementById("modalTrivia");
+    const btnAbrir = document.getElementById("abrirTrivia");
+    const btnCerrar = document.querySelector(".cerrar");
+    
+    btnAbrir.onclick = () => { modal.style.display = "block"; };
+    btnCerrar.onclick = () => { modal.style.display = "none"; };
+    window.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; };
+    
+    document.getElementById("formTrivia").addEventListener("submit", function(e) {
+     e.preventDefault();
+     let puntaje = 0;
+     let salida = "";
+    
+     const respuestas = {
+      p1: "Villasexmir",
+      p2: "1877",
+      p3: "Seminario y Universidad Pontificia de Valladolid",
+      p4: "1901",
+      p5: "Pío XI",
+      p6: "8 de enero de 1936",
+      p7: "Guerra Civil Española",
+      p8: "Fue arrestado por milicianos republicanos",
+      p9: "Asesinado por su fe durante la persecución religiosa",
+      p10: "1997"
+     };
+    
+     for (let i = 1; i <= 10; i++) {
+       let r = document.querySelector(`input[name="p${i}"]:checked`);
+       if (r) {
+         if (r.value === respuestas[`p${i}`]) {
+           puntaje++;
+           salida += `<p class='correcta'>${i}. Correcta ✅</p>`;
+         } else {
+           salida += `<p class='incorrecta'>${i}. Incorrecta ❌. Correcta: ${respuestas[`p${i}`]}</p>`;
+         }
+       } else {
+         salida += `<p class='incorrecta'>${i}. No respondida ❌. Correcta: ${respuestas[`p${i}`]}</p>`;
+       }
+     }
+    
+     // RETROALIMENTACIÓN FINAL
+     let feedback = "";
+     let clase = "";
+     if (puntaje >= 9) {
+       feedback = "¡Excelente! Conocés muy bien la vida del beato Florentino Asensio Barroso.";
+       clase = "excelente";
+     } else if (puntaje >= 6) {
+       feedback = "¡Muy bien! Solo te faltó un poco para hacerlo perfecto.";
+       clase = "bien";
+     } else {
+       feedback = "Podrías repasar un poco más.";
+       clase = "repasar";
+     }
+    
+     salida += `<h4>Puntaje final: ${puntaje} de 10</h4>`;
+     salida += `<div class="feedback ${clase}">${feedback}</div>`;
+    
+     document.getElementById("resultado").innerHTML = salida;
+    });
+    </script>
     <footer class="oscuro">
         <ul>
             <li><a><i class="bi bi-instagram"></i></a></li>
